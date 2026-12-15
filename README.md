@@ -27,7 +27,7 @@ Trabalho com **PCM de frota** e uso tecnologia para que a manutenção aconteça
 
 ### 🧠 Cogit
 
-Meu "segundo cérebro" self-hosted. Junta notas em Markdown, tarefas e o contexto dos meus agentes de IA num lugar só, para que cada agente saiba o que já foi feito antes de agir. Tem visões em quadro, tabela e grafo, servidor MCP, login com 2FA e backup cifrado.
+Meu "segundo cérebro" auto-hospedado. Junta notas em Markdown, tarefas e o contexto dos meus agentes de IA num lugar só, para que cada agente saiba o que já foi feito antes de agir.
 
 ### 🏢 Costenaro Tech
 
@@ -37,40 +37,33 @@ Pela **Costenaro Tech** construo serviços sob medida para outras empresas: site
 
 ### 🧑‍💻 Sobre mim
 
-- 🚛 PCM de frota no dia a dia
+- 🚛 PCM e frota no dia a dia
 - 🤖 Automação e agentes de IA aplicados à operação
-- 📚 Estudando arquitetura de software, testes e segurança
-- 💬 Contato pelo LinkedIn
+- 📚 Estudando arquitetura de software e gestão de processos
+- 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
 
 ---
 
-### 🛠️ Tecnologias que uso hoje
+### 🛠️ Ferramentas que uso hoje
 
-**Back-end e dados**
+**Dados e visualização**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
 
-**Infra e DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Front-end**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-**IA e automação**
+**Automação e IA**
 
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram%20bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+**Base**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
