@@ -1,8 +1,8 @@
 <h1 align="center">Olá 👋, eu sou o Davi</h1>
 
 <p align="center">
-  <b>Manutenção de frota (PCM) + automação com IA</b> · Python · Docker · agentes de IA<br>
-  Construo as ferramentas que eu mesmo uso no trabalho, com o Claude Code como parceiro · Brasil 🇧🇷
+  <b>PCM de frota · Automação · Agentes de IA</b><br>
+  Crio ferramentas que resolvem problemas reais da operação de transporte · Brasil 🇧🇷
 </p>
 
 <p align="center">
@@ -14,30 +14,33 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+### 🚛 O que eu faço
 
-Trabalho com **PCM de frota**: planejo e controlo a manutenção de caminhões, os custos, as multas e o tacógrafo. Não vim da programação. Comecei a programar para resolver problemas reais do meu trabalho, e hoje construo as ferramentas que eu mesmo uso todo dia.
+Trabalho com **PCM de frota** e uso tecnologia para que a manutenção aconteça na hora certa, com menos custo e menos caminhão parado. Não vim da programação: comecei a programar para resolver os problemas que via todo dia na operação, e as ferramentas que construo são usadas no trabalho de verdade.
 
-Meu jeito de trabalhar é usar **IA como parceira**, sem entregar o volante para ela. Eu decido o que o sistema faz e por quê, reviso o desenho antes de qualquer código e nada entra sem os testes passarem. Antes de confiar em algo que construí, peço para apontarem as falhas.
-
-- 🧠 Construindo o **Cogit**, meu "segundo cérebro" self-hosted, que junta notas, tarefas e o contexto dos meus agentes de IA num lugar só
-- 🤖 Mantenho um **agente de IA** que acompanha a manutenção preventiva da frota e conversa comigo pelo Telegram
-- 📊 Transformo planilhas e dados do ERP em **painéis** de custos, compras, multas e sinistros
-- 🔐 Levo **segurança** a sério: login com 2FA, backup cifrado e revisão antes de guardar qualquer segredo
-- 📚 Aprendendo agora: arquitetura de software, testes automatizados e boas práticas de segurança
-- 💬 Contato pelo LinkedIn
+- **Manutenção preventiva por km:** um agente de IA cruza o hodômetro do rastreador com as viagens, avisa o que está para vencer e responde dúvidas pelo Telegram
+- **Custos sob controle:** painéis de custo de manutenção por km, compras, multas e sinistros, gerados direto das planilhas e do ERP, sem montar relatório na mão
+- **Rotina automatizada:** cargas de dados, relatórios e conferências que antes tomavam horas agora rodam sozinhos num servidor
+- **Processos em sistema:** checklists, preparação de veículos novos e requisições de compra com prazo saindo da planilha e indo para um sistema web
 
 ---
 
-### 🚀 Projetos em destaque
+### 🧠 Cogit
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| **Cogit** | App pessoal self-hosted que junta notas em Markdown, tarefas e o contexto dos meus agentes de IA. Visões em quadro, tabela e grafo, servidor MCP, login com 2FA e backup cifrado. | FastAPI · SQLite · React · Docker · Cloudflare |
-| **Agente PCM** | Agente que acompanha a manutenção preventiva por km, cruzando hodômetro do rastreador com as viagens, e conversa pelo Telegram. | Python · PostgreSQL · n8n · Docker |
-| **Multas Analytics** | Coleta e análise das multas da frota, com painel para a gestão. | Python · SQL |
-| **Prospector de sites** | Ferramenta que encontra empresas sem site e prepara a abordagem comercial. | Python |
-| **Painéis de frota** | Relatórios de custos de manutenção (custo por km), compras e sinistros, gerados direto das planilhas e do ERP. | Python · HTML |
+Meu "segundo cérebro" self-hosted. Junta notas em Markdown, tarefas e o contexto dos meus agentes de IA num lugar só, para que cada agente saiba o que já foi feito antes de agir. Tem visões em quadro, tabela e grafo, servidor MCP, login com 2FA e backup cifrado.
+
+### 🏢 Costenaro Tech
+
+Pela **Costenaro Tech** construo serviços sob medida para outras empresas: sites, sistemas internos, automações e agentes de IA pensados para o problema de cada cliente.
+
+---
+
+### 🧑‍💻 Sobre mim
+
+- 🚛 PCM de frota no dia a dia
+- 🤖 Automação e agentes de IA aplicados à operação
+- 📚 Estudando arquitetura de software, testes e segurança
+- 💬 Contato pelo LinkedIn
 
 ---
 
