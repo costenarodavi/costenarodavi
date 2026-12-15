@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <!-- LINKEDIN: troque SEU-PERFIL pelo final do seu link do LinkedIn e apague esta linha de comentário -->
-  <a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/davi-costenaro-25bb7b414/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/costenarodavi?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"></a>
   <img src="https://img.shields.io/badge/Aberto%20a%20projetos-2ea44f?style=for-the-badge" alt="Aberto a projetos">
 </p>
@@ -40,7 +39,7 @@ Pela **Costenaro Tech** construo serviços sob medida para outras empresas: site
 - 🚛 PCM e frota no dia a dia
 - 🤖 Automação e agentes de IA aplicados à operação
 - 📚 Estudando arquitetura de software e gestão de processos
-- 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
+- 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/davi-costenaro-25bb7b414/)
 
 ---
 
