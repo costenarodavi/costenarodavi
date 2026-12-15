@@ -16,10 +16,15 @@
 
 ### 🧑‍💻 Sobre mim
 
-- 🔧 Trabalho com **PCM de frota**: manutenção preventiva, custos, multas e tacógrafo de caminhões
-- 🤖 Tiro o trabalho repetitivo do dia a dia com **agentes de IA** e painéis automáticos
-- 🧠 Construindo o **Cogit**, meu "segundo cérebro" self-hosted para notas, tarefas e agentes
-- 📚 Estudando programação na prática: eu decido o que o sistema faz e por quê, reviso o desenho antes do código e nada entra sem teste passar
+Trabalho com **PCM de frota**: planejo e controlo a manutenção de caminhões, os custos, as multas e o tacógrafo. Não vim da programação. Comecei a programar para resolver problemas reais do meu trabalho, e hoje construo as ferramentas que eu mesmo uso todo dia.
+
+Meu jeito de trabalhar é usar **IA como parceira**, sem entregar o volante para ela. Eu decido o que o sistema faz e por quê, reviso o desenho antes de qualquer código e nada entra sem os testes passarem. Antes de confiar em algo que construí, peço para apontarem as falhas.
+
+- 🧠 Construindo o **Cogit**, meu "segundo cérebro" self-hosted, que junta notas, tarefas e o contexto dos meus agentes de IA num lugar só
+- 🤖 Mantenho um **agente de IA** que acompanha a manutenção preventiva da frota e conversa comigo pelo Telegram
+- 📊 Transformo planilhas e dados do ERP em **painéis** de custos, compras, multas e sinistros
+- 🔐 Levo **segurança** a sério: login com 2FA, backup cifrado e revisão antes de guardar qualquer segredo
+- 📚 Aprendendo agora: arquitetura de software, testes automatizados e boas práticas de segurança
 - 💬 Contato pelo LinkedIn
 
 ---
